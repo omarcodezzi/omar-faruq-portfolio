@@ -62,7 +62,8 @@ export interface ProjectItem {
     | 'azra'
     | 'bondhu'
     | 'madrasa'
-    | 'bdgarments';
+    | 'bdgarments'
+    | 'qavyvren';
   slides: {
     title: string;
     caption: string;
@@ -113,7 +114,7 @@ export const PROFILE = {
 
 export const STATS = [
   { value: '6+', label: 'Years industry experience' },
-  { value: '14+', label: 'Enterprise & personal systems' },
+  { value: '15+', label: 'Enterprise & personal systems' },
   { value: '60×', label: 'Batch query gain (2h → 2m)' },
   { value: 'NBR', label: 'Compliant VAT & FinTech' },
 ];
@@ -651,6 +652,41 @@ export const PROJECTS: ProjectItem[] = [
           { label: 'Certification', value: 'NBR Enlisted' },
           { label: 'Reports', value: 'Crystal + SQL' },
           { label: 'Forms', value: 'Mushak 6.3' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'qavyvren-store',
+    title: 'Qavyvren — Fashion, Fragrance & Lifestyle Store',
+    subtitle: 'FULL-STACK SERVERLESS E-COMMERCE',
+    category: 'Personal Projects',
+    period: 'Personal · Live',
+    featured: true,
+    liveUrl: 'https://qavyvren-store.netlify.app/',
+    summary:
+      'Full-stack bilingual (English/Bangla) lifestyle storefront for signature Eau de Parfum and handcrafted Aarong cotton wear, powered by React 19, Netlify Functions, and Netlify Database.',
+    contributions: [
+      'Built a multi-page React 19 storefront (Shop, Lookbook, Track Order, Style Guide, Our Story, Checkout) with bilingual EN/বাংলা switching and slide-over Cart drawer.',
+      'Engineered a 3-step /checkout flow with district delivery pricing, coupon support, order tracking (Track Your Order), and payment options for bKash, Nagad, Rocket, and Cash on Delivery.',
+      'Implemented serverless backend endpoints and persistent order/catalog storage using Netlify Functions and Netlify Database (@netlify/database).',
+    ],
+    stack: ['React 19', 'React Router 7', 'Tailwind CSS 4', 'Netlify Functions', 'Netlify Database', 'Bilingual (EN/BN)'],
+    architecture: {
+      frontend: 'React 19 + React Router 7 + Tailwind CSS 4 bilingual storefront with slide-over cart & concierge',
+      backend: 'Netlify Functions serverless API handling order placement, tracking, and catalog routes',
+      dataLayer: 'Netlify Database (@netlify/database) persisting products, coupons, and customer orders',
+      impact: 'Live production D2C storefront on Netlify supporting nationwide Bangladesh COD & MFS payments',
+    },
+    visualTheme: 'qavyvren',
+    slides: [
+      {
+        title: 'Storefront, Cart & /checkout Flow',
+        caption: 'Bilingual EN/বাংলা commerce platform with Netlify Functions + Netlify Database.',
+        metrics: [
+          { label: 'Frontend', value: 'React 19 + Vite' },
+          { label: 'Backend', value: 'Netlify DB' },
+          { label: 'Payments', value: 'bKash / COD' },
         ],
       },
     ],

@@ -193,7 +193,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResume }) => {
                 <div className="relative z-10 flex h-[320px] w-[270px] items-end justify-center overflow-hidden rounded-2xl border border-[var(--line)] bg-[#132924]/92 shadow-[0_24px_60px_rgba(0,0,0,0.28)] backdrop-blur-sm sm:h-[370px] sm:w-[300px]">
                   {!imgFailed ? (
                     <img
-                      src="/portrait.jpg"
+                      src={`${import.meta.env.BASE_URL}portrait.jpg`}
                       alt={`Portrait of ${PROFILE.name}`}
                       onError={() => setImgFailed(true)}
                       className="h-full w-full object-cover object-top grayscale contrast-125"

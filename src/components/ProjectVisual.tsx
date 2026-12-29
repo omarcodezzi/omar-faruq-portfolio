@@ -95,6 +95,12 @@ export const ProjectVisual: React.FC<ProjectVisualProps> = ({ theme, compact = t
       nodes: ['Own Factory', 'Admin CRUD', 'Drive Images', 'COD Tiers'],
       accent: '#eab308',
     },
+    qavyvren: {
+      tag: 'QAVYVREN // NETLIFY FUNCTIONS + DB',
+      headline: 'Shop (EN/বাংলা) → Cart Drawer → /checkout (bKash / COD)',
+      nodes: ['React 19', 'Netlify DB', 'Track Order', 'Concierge'],
+      accent: '#c9822b',
+    },
   };
 
   const cfg = labels[theme];

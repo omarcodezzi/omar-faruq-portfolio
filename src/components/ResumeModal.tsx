@@ -12,7 +12,7 @@ interface ResumeModalProps {
   onClose: () => void;
 }
 
-const PDF_URL = '/Omar_Faruq_Resume.pdf';
+const PDF_URL = `${import.meta.env.BASE_URL}Omar_Faruq_Resume.pdf`;
 
 export const ResumeModal: React.FC<ResumeModalProps> = ({ open, onClose }) => {
   const [viewMode, setViewMode] = useState<'pdf' | 'interactive'>('pdf');

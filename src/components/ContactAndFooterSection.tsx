@@ -398,7 +398,7 @@ export const ContactAndFooterSection: React.FC<ContactAndFooterSectionProps> = (
                 </li>
                 <li>
                   <a
-                    href="/Omar_Faruq_Resume.pdf"
+                    href={`${import.meta.env.BASE_URL}Omar_Faruq_Resume.pdf`}
                     download="Omar_Faruq_Resume.pdf"
                     className="hover:text-[var(--emerald)]"
                   >
