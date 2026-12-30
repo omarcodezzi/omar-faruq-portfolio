@@ -101,6 +101,12 @@ export const ProjectVisual: React.FC<ProjectVisualProps> = ({ theme, compact = t
       nodes: ['React 19', 'Netlify DB', 'Track Order', 'Concierge'],
       accent: '#c9822b',
     },
+    designpaints: {
+      tag: 'DESIGN PAINTS BD // ANGULAR 22 SSG',
+      headline: 'Color Swatches (/en & /bn) → Before/After → Quote Builder',
+      nodes: ['Angular 22', 'SSG + SEO', 'Hex Catalog', 'Quote Brief'],
+      accent: '#c9822b',
+    },
   };
 
   const cfg = labels[theme];
