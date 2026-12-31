@@ -196,7 +196,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResume }) => {
                       src={`${import.meta.env.BASE_URL}portrait.jpg`}
                       alt={`Portrait of ${PROFILE.name}`}
                       onError={() => setImgFailed(true)}
-                      className="h-full w-full object-cover object-top grayscale contrast-125"
+                      className="h-full w-full object-cover object-top"
                     />
                   ) : (
                     <div className="relative flex h-full w-full flex-col items-center justify-between p-6">
